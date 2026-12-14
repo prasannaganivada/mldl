@@ -1,0 +1,1043 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNDENWm3VxGrpEqIenFAe+3",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/prasannaganivada/mldl/blob/main/week2ipynb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "zJzgfZ74jxdh",
+        "outputId": "2761e9fb-bb5b-4719-d666-898ca4788cc6"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Array: [10 20 30 40 50]\n"
+          ]
+        }
+      ],
+      "source": [
+        "import numpy as np\n",
+        "numbers = np.array([10, 20, 30, 40, 50])\n",
+        "\n",
+        "print(\"Array:\", numbers)\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "array = np.zeros(5) #adds zerosin the array\n",
+        "\n",
+        "print(array)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "1w03lQeVj8sA",
+        "outputId": "75e625de-197e-4d10-8446-a60443206aeb"
+      },
+      "execution_count": 42,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0. 0. 0. 0. 0.]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "aaray = np.array([10, 20, 30, 40, 50]) #initializing the array\n",
+        "\n",
+        "print(\"Array:\", aaray)\n",
+        "print(\"Number of Dimensions:\", aaray.ndim)\n",
+        "print(\"Shape:\", aaray.shape)\n",
+        "print(\"Total Elements:\", aaray.size)\n",
+        "print(\"Data Type:\", aaray.dtype)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "6daU6hEkkFGC",
+        "outputId": "315ccd40-6825-4879-f2aa-516ff93b32bb"
+      },
+      "execution_count": 39,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Array: [10 20 30 40 50]\n",
+            "Number of Dimensions: 1\n",
+            "Shape: (5,)\n",
+            "Total Elements: 5\n",
+            "Data Type: int64\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "array = np.array([\n",
+        "    [10, 20, 30],\n",
+        "    [40, 50, 60]\n",
+        "])\n",
+        "\n",
+        "print(array)\n",
+        "print(\"Dimensions:\", array.ndim)\n",
+        "print(\"Shape:\", array.shape)\n",
+        "print(\"Total Elements:\", array.size)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "SMQIOcgfkGwc",
+        "outputId": "5846b31e-24a2-4727-e479-168002319a64"
+      },
+      "execution_count": 45,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[10 20 30]\n",
+            " [40 50 60]]\n",
+            "Dimensions: 2\n",
+            "Shape: (2, 3)\n",
+            "Total Elements: 6\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "array = np.zeros((2, 3))\n",
+        "\n",
+        "print(array)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "YKaNi58CkP2j",
+        "outputId": "6527bd1b-bf67-4cac-e2c0-6f955ac9753b"
+      },
+      "execution_count": 41,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[0. 0. 0.]\n",
+            " [0. 0. 0.]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.array([10, 20, 30, 40, 50])\n",
+        "\n",
+        "print(\"First Element:\", arr[0])\n",
+        "print(\"Third Element:\", arr[2])\n",
+        "print(\"Last Element:\", arr[-1])\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "DbY-hu77kUrU",
+        "outputId": "534bc990-5f6d-4152-9f89-2f68dbe799e5"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "First Element: 10\n",
+            "Third Element: 30\n",
+            "Last Element: 50\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.array([\n",
+        "    [10, 20, 30],\n",
+        "    [40, 50, 60]\n",
+        "])\n",
+        "\n",
+        "print(\"1st Row, 1st Column:\", arr[0, 0])\n",
+        "print(\"1st Row, 3rd Column:\", arr[0, 2])\n",
+        "print(\"2nd Row, 2nd Column:\", arr[1, 1])\n",
+        "print(\"Last Element:\", arr[-1, -1])\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qJpgYsB-kYG5",
+        "outputId": "d15ba75b-b244-466b-8480-bb608fe8ca4f"
+      },
+      "execution_count": 10,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1st Row, 1st Column: 10\n",
+            "1st Row, 3rd Column: 30\n",
+            "2nd Row, 2nd Column: 50\n",
+            "Last Element: 60\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.array([10, 20, 30, 40, 50, 60])\n",
+        "\n",
+        "print(\"1st Three Elements:\", arr[0:3])\n",
+        "print(\"Elements from Index 2:\", arr[2:])\n",
+        "print(\"1st Four Elements:\", arr[:4])\n",
+        "print(\"Every Second Element:\", arr[::2])\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5CQ6Ced8kbmI",
+        "outputId": "dedb12a2-603b-438f-ed8d-864eb394d577"
+      },
+      "execution_count": 11,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1st Three Elements: [10 20 30]\n",
+            "Elements from Index 2: [30 40 50 60]\n",
+            "1st Four Elements: [10 20 30 40]\n",
+            "Every Second Element: [10 30 50]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.array([\n",
+        "    [10, 20, 30],\n",
+        "    [40, 50, 60],\n",
+        "    [70, 80, 90]\n",
+        "])\n",
+        "\n",
+        "print(\"1st Row:\")\n",
+        "print(arr[0, :])\n",
+        "\n",
+        "print(\"Second Column:\")\n",
+        "print(arr[:, 1])\n",
+        "\n",
+        "print(\"1st Two Rows and 1st Two Columns:\")\n",
+        "print(arr[0:2, 0:2])\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Nf5E1lk2llkY",
+        "outputId": "686de790-faa8-43bf-a849-b7a0325d6a44"
+      },
+      "execution_count": 12,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1st Row:\n",
+            "[10 20 30]\n",
+            "Second Column:\n",
+            "[20 50 80]\n",
+            "1st Two Rows and 1st Two Columns:\n",
+            "[[10 20]\n",
+            " [40 50]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "a = np.array([10, 20, 30])\n",
+        "b = np.array([1, 2, 3])\n",
+        "\n",
+        "print(a)\n",
+        "print( b)\n",
+        "\n",
+        "print( a + b)\n",
+        "print( a - b)\n",
+        "print( a * b)\n",
+        "print( a / b)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "vHsMp8RElvbb",
+        "outputId": "1642e57e-4dd9-4e1e-cc9f-7e686eac58cf"
+      },
+      "execution_count": 13,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[10 20 30]\n",
+            "[1 2 3]\n",
+            "[11 22 33]\n",
+            "[ 9 18 27]\n",
+            "[10 40 90]\n",
+            "[10. 10. 10.]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#scalaroperations\n",
+        "import numpy as np\n",
+        "\n",
+        "array = np.array([10, 20, 30, 40])\n",
+        "\n",
+        "print( array)\n",
+        "\n",
+        "print(\"Addition:\", array + 5)\n",
+        "print(\"Subtraction:\", array - 5)\n",
+        "print(\"Multiplication:\", array * 2)\n",
+        "print(\"Division:\", array / 2)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "XKephTUwl-vN",
+        "outputId": "740d15e5-d56f-4d43-aeff-98a7b8400d6f"
+      },
+      "execution_count": 19,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[10 20 30 40]\n",
+            "Addition: [15 25 35 45]\n",
+            "Subtraction: [ 5 15 25 35]\n",
+            "Multiplication: [20 40 60 80]\n",
+            "Division: [ 5. 10. 15. 20.]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "marks = np.array([75, 80, 85, 90, 95])\n",
+        "\n",
+        "print(\"Marks:\", marks)\n",
+        "\n",
+        "print(\"Total Marks:\", np.sum(marks))\n",
+        "print(\"Average Marks:\", np.mean(marks))\n",
+        "print(\"Maximum Marks:\", np.max(marks))\n",
+        "print(\"Minimum Marks:\", np.min(marks))\n",
+        "print(\"Median Marks:\", np.median(marks))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "lpsBXB7OmWIL",
+        "outputId": "94c24d2a-f579-42b6-f019-7e099c0dc1b9"
+      },
+      "execution_count": 16,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Marks: [75 80 85 90 95]\n",
+            "Total Marks: 425\n",
+            "Average Marks: 85.0\n",
+            "Maximum Marks: 95\n",
+            "Minimum Marks: 75\n",
+            "Median Marks: 85.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "array = np.array([\n",
+        "    [10, 20, 30],\n",
+        "    [40, 50, 60]\n",
+        "])\n",
+        "\n",
+        "\n",
+        "print(array)\n",
+        "\n",
+        "print(\"Total Sum:\", np.sum(array))\n",
+        "\n",
+        "print(\"Column-wise Sum:\")\n",
+        "print(np.sum(array, axis=0))\n",
+        "\n",
+        "print(\"Row-wise Sum:\")\n",
+        "print(np.sum(array, axis=1))\n",
+        "\n",
+        "print(\"Column-wise Average:\")\n",
+        "print(np.mean(array, axis=0))\n",
+        "\n",
+        "print(\"Row-wise Average:\")\n",
+        "print(np.mean(array, axis=1))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "GngxnRbKmcM9",
+        "outputId": "34248191-726b-4b40-bc51-ca3ffbcadf5a"
+      },
+      "execution_count": 18,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[10 20 30]\n",
+            " [40 50 60]]\n",
+            "Total Sum: 210\n",
+            "Column-wise Sum:\n",
+            "[50 70 90]\n",
+            "Row-wise Sum:\n",
+            "[ 60 150]\n",
+            "Column-wise Average:\n",
+            "[25. 35. 45.]\n",
+            "Row-wise Average:\n",
+            "[20. 50.]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "array = np.array([10, 20, 30, 40, 50, 60])\n",
+        "\n",
+        "new = array.reshape(2, 3)\n",
+        "\n",
+        "print(\"Original Array:\")\n",
+        "print(array)\n",
+        "\n",
+        "print(\"modified Array:\")\n",
+        "print(new)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "b4Xopw-Cm0lY",
+        "outputId": "2e5441e0-5fd3-4619-d069-574b99eaa50a"
+      },
+      "execution_count": 23,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Original Array:\n",
+            "[10 20 30 40 50 60]\n",
+            "modified Array:\n",
+            "[[10 20 30]\n",
+            " [40 50 60]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "array = np.array([1, 2, 3, 4, 5, 6])\n",
+        "\n",
+        "print(array.reshape(3, 2))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Mwpn8V8EnJXY",
+        "outputId": "d2f29bda-2fbf-4742-976a-7e4dde1d7333"
+      },
+      "execution_count": 24,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[1 2]\n",
+            " [3 4]\n",
+            " [5 6]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "array = np.array([\n",
+        "    [10, 20, 30],\n",
+        "    [40, 50, 60]\n",
+        "])\n",
+        "\n",
+        "\n",
+        "print(array)\n",
+        "\n",
+        "print(\"Transpose:\")\n",
+        "print(array.T)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "PwTQkTennO_-",
+        "outputId": "6088b7c7-1b47-4d6d-b966-372ff749f676"
+      },
+      "execution_count": 25,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[10 20 30]\n",
+            " [40 50 60]]\n",
+            "Transpose:\n",
+            "[[10 40]\n",
+            " [20 50]\n",
+            " [30 60]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "temperature = np.array([28, 30, 32, 29, 35, 31, 33])\n",
+        "\n",
+        "print(\"Temperature Readings:\", temperature)\n",
+        "\n",
+        "average = np.mean(temperature)\n",
+        "maximum = np.max(temperature)\n",
+        "minimum = np.min(temperature)\n",
+        "temperature_range = maximum - minimum\n",
+        "\n",
+        "print(\"Average Temperature:\", average)\n",
+        "print(\"Maximum Temperature:\", maximum)\n",
+        "print(\"Minimum Temperature:\", minimum)\n",
+        "print(\"Temperature Range:\", temperature_range)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Mq2hq7sEnVi_",
+        "outputId": "0ddcef96-0a6e-484e-bd62-feba2891db6a"
+      },
+      "execution_count": 26,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Temperature Readings: [28 30 32 29 35 31 33]\n",
+            "Average Temperature: 31.142857142857142\n",
+            "Maximum Temperature: 35\n",
+            "Minimum Temperature: 28\n",
+            "Temperature Range: 7\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "sensor_data = np.array([\n",
+        "    [28.5, 2.1],\n",
+        "    [30.0, 2.5],\n",
+        "    [32.5, 3.0],\n",
+        "    [35.0, 4.2]\n",
+        "])\n",
+        "\n",
+        "print(\"Sensor Data:\")\n",
+        "print(sensor_data)\n",
+        "\n",
+        "print(\"Shape:\", sensor_data.shape)\n",
+        "\n",
+        "average_values = np.mean(sensor_data, axis=0)\n",
+        "\n",
+        "print(\"Average Temperature:\", average_values[0])\n",
+        "print(\"Average Vibration:\", average_values[1])\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "-neypmOTnYxd",
+        "outputId": "6a8f021b-ba1a-42c4-9036-c035dfc12faa"
+      },
+      "execution_count": 27,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Sensor Data:\n",
+            "[[28.5  2.1]\n",
+            " [30.   2.5]\n",
+            " [32.5  3. ]\n",
+            " [35.   4.2]]\n",
+            "Shape: (4, 2)\n",
+            "Average Temperature: 31.5\n",
+            "Average Vibration: 2.95\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "temperature = np.array([28, 30, 32, 29, 35, 31, 33])\n",
+        "\n",
+        "result = temperature > 30\n",
+        "\n",
+        "print(\"Temperature Readings:\")\n",
+        "print(temperature)\n",
+        "\n",
+        "print(\"Comparison Result:\")\n",
+        "print(result)\n",
+        "\n",
+        "print(\"Readings Above 30°C:\")\n",
+        "print(temperature[result])\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pvYoxQMTnbw8",
+        "outputId": "b88fedc1-2768-40f8-88a8-08b3a0bd7a3e"
+      },
+      "execution_count": 28,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Temperature Readings:\n",
+            "[28 30 32 29 35 31 33]\n",
+            "Comparison Result:\n",
+            "[False False  True False  True  True  True]\n",
+            "Readings Above 30°C:\n",
+            "[32 35 31 33]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])\n",
+        "\n",
+        "print(\"Array:\", arr)\n",
+        "print(\"Number of dimensions:\", arr.ndim)\n",
+        "print(\"Shape:\", arr.shape)\n",
+        "print(\"Total number of elements:\", arr.size)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Pkp7w8dVnf60",
+        "outputId": "c0c4be52-88c0-40aa-a437-abecfbbf6a60"
+      },
+      "execution_count": 29,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Array: [ 1  2  3  4  5  6  7  8  9 10]\n",
+            "Number of dimensions: 1\n",
+            "Shape: (10,)\n",
+            "Total number of elements: 10\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.array([5, 10, 15, 20, 25, 30])\n",
+        "\n",
+        "print(\"First element:\", arr[0])\n",
+        "print(\"Third element:\", arr[2])\n",
+        "print(\"Last element:\", arr[-1])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "u-q_zHPzn2Jc",
+        "outputId": "21004ebe-6419-48b2-89ec-c85376b7a85f"
+      },
+      "execution_count": 31,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "First element: 5\n",
+            "Third element: 15\n",
+            "Last element: 30\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.arange(1, 21)\n",
+        "\n",
+        "print(\"First five elements:\", arr[:5])\n",
+        "print(\"Last five elements:\", arr[-5:])\n",
+        "print(\"Elements from index 5 to 10:\", arr[5:11])\n",
+        "print(\"Every second element:\", arr[::2])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "OReSZkyqoBE2",
+        "outputId": "df8222e0-a0dc-4b8a-e4fd-33157eb3b780"
+      },
+      "execution_count": 32,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "First five elements: [1 2 3 4 5]\n",
+            "Last five elements: [16 17 18 19 20]\n",
+            "Elements from index 5 to 10: [ 6  7  8  9 10 11]\n",
+            "Every second element: [ 1  3  5  7  9 11 13 15 17 19]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "A = np.array([10, 20, 30, 40])\n",
+        "B = np.array([2, 4, 6, 8])\n",
+        "\n",
+        "print(\"Addition:\", A + B)\n",
+        "print(\"Subtraction:\", A - B)\n",
+        "print(\"Multiplication:\", A * B)\n",
+        "print(\"Division:\", A / B)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "_SY6oOJ8oO7v",
+        "outputId": "a1abb350-bd18-41ba-cdc7-947c897aacc5"
+      },
+      "execution_count": 33,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Addition: [12 24 36 48]\n",
+            "Subtraction: [ 8 16 24 32]\n",
+            "Multiplication: [ 20  80 180 320]\n",
+            "Division: [5. 5. 5. 5.]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "marks = np.array([85, 90, 78, 95, 88])\n",
+        "\n",
+        "print(\"Total marks:\", np.sum(marks))\n",
+        "print(\"Average marks:\", np.mean(marks))\n",
+        "print(\"Maximum marks:\", np.max(marks))\n",
+        "print(\"Minimum marks:\", np.min(marks))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Ml76AFgeoSlM",
+        "outputId": "dcbe6dcb-52c4-4ca0-f257-8894c17b877b"
+      },
+      "execution_count": 34,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Total marks: 436\n",
+            "Average marks: 87.2\n",
+            "Maximum marks: 95\n",
+            "Minimum marks: 78\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "arr = np.arange(1, 13)\n",
+        "\n",
+        "print(\"Original array:\", arr)\n",
+        "print(\"3 x 4 array:\\n\", arr.reshape(3, 4))\n",
+        "print(\"4 x 3 array:\\n\", arr.reshape(4, 3))\n",
+        "print(\"2 x 6 array:\\n\", arr.reshape(2, 6))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rkelsGI2oYCA",
+        "outputId": "68b3e6a3-a544-455d-f1b5-90bd88c65023"
+      },
+      "execution_count": 35,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Original array: [ 1  2  3  4  5  6  7  8  9 10 11 12]\n",
+            "3 x 4 array:\n",
+            " [[ 1  2  3  4]\n",
+            " [ 5  6  7  8]\n",
+            " [ 9 10 11 12]]\n",
+            "4 x 3 array:\n",
+            " [[ 1  2  3]\n",
+            " [ 4  5  6]\n",
+            " [ 7  8  9]\n",
+            " [10 11 12]]\n",
+            "2 x 6 array:\n",
+            " [[ 1  2  3  4  5  6]\n",
+            " [ 7  8  9 10 11 12]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "temp = np.array([25, 28, 30, 32, 35, 37, 40])\n",
+        "\n",
+        "print(\"Average temperature:\", np.mean(temp))\n",
+        "print(\"Maximum temperature:\", np.max(temp))\n",
+        "print(\"Minimum temperature:\", np.min(temp))\n",
+        "print(\"Readings greater than 30°C:\", temp[temp > 30])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "L-HjypGQoaIh",
+        "outputId": "1b5e9750-7a86-4a67-d7e6-405418da7fca"
+      },
+      "execution_count": 36,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Average temperature: 32.42857142857143\n",
+            "Maximum temperature: 40\n",
+            "Minimum temperature: 25\n",
+            "Readings greater than 30°C: [32 35 37 40]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "marks = np.array([[85, 90, 80, 95],\n",
+        "                  [75, 88, 92, 85],\n",
+        "                  [90, 85, 95, 80]])\n",
+        "\n",
+        "print(\"Marks:\\n\", marks)\n",
+        "print(\"Total marks of each student:\", np.sum(marks, axis=1))\n",
+        "print(\"Average marks of each student:\", np.mean(marks, axis=1))\n",
+        "print(\"Average marks in each subject:\", np.mean(marks, axis=0))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "BuExtZ0sodYJ",
+        "outputId": "c5106b25-21cb-472b-d363-494dcf8ed466"
+      },
+      "execution_count": 37,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Marks:\n",
+            " [[85 90 80 95]\n",
+            " [75 88 92 85]\n",
+            " [90 85 95 80]]\n",
+            "Total marks of each student: [350 340 350]\n",
+            "Average marks of each student: [87.5 85.  87.5]\n",
+            "Average marks in each subject: [83.33333333 87.66666667 89.         86.66666667]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "\n",
+        "data = np.array([[25, 10],\n",
+        "                 [28, 12],\n",
+        "                 [30, 15],\n",
+        "                 [32, 14],\n",
+        "                 [35, 18]])\n",
+        "\n",
+        "print(\"Sensor readings:\\n\", data)\n",
+        "print(\"Average temperature:\", np.mean(data[:, 0]))\n",
+        "print(\"Average vibration:\", np.mean(data[:, 1]))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "WjmVcuMColFK",
+        "outputId": "9a01321c-ea22-492f-f1e9-9ba6abdc9a05"
+      },
+      "execution_count": 38,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Sensor readings:\n",
+            " [[25 10]\n",
+            " [28 12]\n",
+            " [30 15]\n",
+            " [32 14]\n",
+            " [35 18]]\n",
+            "Average temperature: 30.0\n",
+            "Average vibration: 13.8\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
